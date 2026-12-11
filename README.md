@@ -4,7 +4,7 @@ DEMO Link:
 
 # Project description
 
-Pantry recipes is a Python desktop app that helps you decide what to bake with the ingredients you already have. Select ingredients from your pantry, then search for cookies, brownies, cheesecakes, and muffins. The app puts recipes that need the fewest additional ingredients first, so you can quickly see what you are already able to bake or what you’d need to buy.
+Pantry Recipes is a Python desktop app that helps you decide what to bake with the ingredients you already have. Select ingredients from your pantry, then search for cookies, brownies, cheesecakes, and muffins. The app puts recipes that need the fewest additional ingredients first, so you can quickly see what you are already able to bake or what you’d need to buy.
 
 The recipe detail page also lets you switch up the portion sizes. You are able to move the batch yield slider to change how many servings you want to make. The app recalculates the measurements live and shows the multiplier used to scale the original recipe.
 
