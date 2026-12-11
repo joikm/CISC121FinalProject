@@ -6,7 +6,7 @@ DEMO Link:
 
 Pantry Recipes is a Python desktop app that helps you decide what to bake with the ingredients you already have. Select ingredients from your pantry, then search for cookies, brownies, cheesecakes, and muffins. The app puts recipes that need the fewest additional ingredients first, so you can quickly see what you are already able to bake or what you’d need to buy.
 
-The recipe detail page also lets you switch up the portion sizes. You are able to move the batch yield slider to change how many servings you want to make. The app recalculates the measurements live and shows the multiplier used to scale the original recipe.
+The recipe detail page also lets you switch up the portion sizes. You are able to move the batch yield slider to change how many servings you want to make. The app recalculates the measurements live to match what serving size you want so you don't have to calculate anything yourself.
 
 # Features
 - **Ingredient search** with a live recipe count as you check and uncheck ingredients
@@ -16,9 +16,14 @@ The recipe detail page also lets you switch up the portion sizes. You are able t
 - **Clear all** to reset the ingredient selections, recipe count, and search results
 
 # Installation instructions
-1. Install Python 3 with Tkinter
-2. Clone this repository on GitHub and extract it
-3. Keep `main.py`, `recipes.json`, and the recipe photo folder together in the project directory
+**Requirements:** Python 3.10 or newer (Tkinter is included with the standard Python installer on Windows and macOS; on Linux you may need `sudo apt install python3-tk`).
+
+1. Download the repository as a ZIP from GitHub and extract it, or clone it
+2. Make sure these are all in the **same folder**:
+- `main.py`
+- `recipes.json`
+- `image` (folder containing the recipe photos)
+3. No third-party packages are required since everything uses the Python standard library
 
 # Steps to run the application
 Open and run `main.py`:
