@@ -9,8 +9,7 @@
       "Flour": ["1", "cup"],
       "Butter": ["1/2", "cup"],
       "Granulated sugar": ["1/4", "cup"],
-      "Salt": ["1/4", "tsp"]
-    },
+      "Salt": ["1/4", "tsp"]},
     "image": "image\\shortbread cookies.png",
     "steps": ["Preheat the oven to 350°F (175°C).", 
     "In a large bowl, mix flour, sugar, and salt.",
@@ -31,8 +30,7 @@
       "Granulated sugar": ["3/4", "cup"], "Brown sugar": ["3/4", "cup"],
       "Eggs": ["2", "whole"], "Vanilla extract": ["2", "tsp"],
       "Baking soda": ["1", "tsp"], "Salt": ["1", "tsp"],
-      "Chocolate chips": ["2", "cups"]
-    },
+      "Chocolate chips": ["2", "cups"]},
     "image": "image\\chocolate chip cookies.png",
     "steps": ["Preheat the oven to 350°F (175°C).", 
     "In a large bowl, mix flour, baking soda, and salt.",
@@ -56,8 +54,7 @@
       "Granulated sugar": ["3/4", "cup"], "Brown sugar": ["3/4", "cup"],
       "Eggs": ["2", "whole"], "Vanilla extract": ["2", "tsp"],
       "Baking soda": ["1", "tsp"], "Salt": ["1/2", "tsp"],
-      "Cinnamon": ["1", "tsp"], "Oats": ["3", "cups"]
-    },
+      "Cinnamon": ["1", "tsp"], "Oats": ["3", "cups"]},
     "image": "image/oatmeal cookies.png",
     "steps": ["Preheat the oven to 350°F (175°C).", "In a large bowl, mix flour, baking soda, salt, and cinnamon.",
     "In a separate bowl, cream together butter and sugars until light and fluffy.",
@@ -78,8 +75,7 @@
       "Flour": ["2 3/4", "cups"], "Butter": ["1", "cup"],
       "Granulated sugar": ["1 1/2", "cups"], "Eggs": ["2", "whole"],
       "Vanilla extract": ["2", "tsp"], "Baking powder": ["1", "tsp"],
-      "Salt": ["1/2", "tsp"]
-    },
+      "Salt": ["1/2", "tsp"]},
     "image": "image\\sugar cookies.png",
     "steps": ["Preheat the oven to 350°F (175°C).", "In a large bowl, mix flour, baking powder, and salt.",
     "In a separate bowl, cream together butter and sugar until light and fluffy.",
@@ -101,8 +97,7 @@
       "Granulated sugar": ["1 1/2", "cups"], "Brown sugar": ["1/2", "cup"],
       "Eggs": ["3", "whole"], "Vanilla extract": ["2", "tsp"],
       "Baking powder": ["1", "tsp"], "Salt": ["1/2", "tsp"],
-      "Cocoa powder": ["3/4", "cup"]
-    },
+      "Cocoa powder": ["3/4", "cup"]},
     "image": "image\\brownies.png",
     "steps": ["Preheat the oven to 350°F (175°C).", "In a large bowl, mix flour, cocoa powder, baking powder, and salt.",
     "In a separate bowl, cream together butter and sugars until light and fluffy.",
@@ -122,16 +117,14 @@
       "Flour": ["2", "cups"], "Butter": ["1", "cup"],
       "Granulated sugar": ["1", "cup"], "Brown sugar": ["1", "cup"],
       "Eggs": ["2", "whole"], "Vanilla extract": ["2", "tsp"],
-      "Baking powder": ["1", "tsp"], "Salt": ["1/2", "tsp"]
-    },
+      "Baking powder": ["1", "tsp"], "Salt": ["1/2", "tsp"]},
     "image": "image\\blondies.png",
-    "steps": ["Preheat the oven to 325°F (163°C).", "In a large bowl, mix graham cracker crumbs and melted butter.",
-    "Press the mixture into the bottom of a springform pan to form the crust.",
-    "In a separate bowl, beat cream cheese and sugar until smooth.", 
-    "Add eggs and vanilla extract to the cream cheese mixture and mix well.",
-    "Pour the batter over the crust in the springform pan.", 
-    "Bake for 50-60 minutes or until the center is set.",
-    "Allow cheesecake to cool before serving."]},
+    "steps": ["Preheat the oven to 350°F (175°C).", "In a large bowl, mix flour, baking powder, and salt.",
+    "In a separate bowl, cream together butter and sugars until light and fluffy.",
+    "Add eggs and vanilla extract to the butter mixture and mix well.",
+    "Gradually add the dry ingredients to the wet ingredients and mix until just combined.",
+    "Pour the batter into a greased baking pan.", "Bake for 25-30 minutes or until a toothpick inserted into the center comes out clean.",
+    "Allow blondies to cool before cutting and serving."]},
 
   {"name": "Classic Cheesecake", 
     "category": "Cheesecakes",
@@ -143,8 +136,7 @@
     "amounts": {
       "Cream cheese": ["32", "oz"], "Granulated sugar": ["1", "cup"],
       "Eggs": ["4", "whole"], "Vanilla extract": ["2", "tsp"],
-      "Graham cracker crumbs": ["2", "cups"], "Butter": ["1/2", "cup"]
-    },
+      "Graham cracker crumbs": ["2", "cups"], "Butter": ["1/2", "cup"]},
     "image": "image\\cheesecake.png",
     "steps": ["Preheat the oven to 325°F (163°C).", "In a large bowl, mix graham cracker crumbs and melted butter.",
     "Press the mixture into the bottom of a springform pan to form the crust.",
@@ -165,8 +157,7 @@
       "Cream cheese": ["32", "oz"], "Granulated sugar": ["1", "cup"],
       "Eggs": ["4", "whole"], "Vanilla extract": ["2", "tsp"],
       "Graham cracker crumbs": ["2", "cups"], "Butter": ["1/2", "cup"],
-      "Cocoa powder": ["1/2", "cup"]
-    },
+      "Cocoa powder": ["1/2", "cup"]},
     "image": "image\\chocolate cheesecake.png",
     "steps": ["Preheat the oven to 325°F (163°C).", "In a large bowl, mix graham cracker crumbs and melted butter.", 
     "Press the mixture into the bottom of a springform pan to form the crust.",
@@ -187,8 +178,7 @@
       "Flour": ["2", "cups"], "Butter": ["1/2", "cup"],
       "Granulated sugar": ["3/4", "cup"], "Eggs": ["2", "whole"],
       "Milk": ["3/4", "cup"], "Vanilla extract": ["2", "tsp"],
-      "Baking powder": ["2 1/2", "tsp"], "Salt": ["1/2", "tsp"]
-    },
+      "Baking powder": ["2 1/2", "tsp"], "Salt": ["1/2", "tsp"]},
     "image": "image\\vanilla muffins.png",
     "steps": ["Preheat the oven to 350°F (175°C).", "In a large bowl, mix flour, baking powder, and salt.", 
     "In a separate bowl, cream together butter and sugar until light and fluffy.", 
@@ -209,8 +199,7 @@
       "Granulated sugar": ["3/4", "cup"], "Eggs": ["2", "whole"],
       "Milk": ["1/2", "cup"], "Vanilla extract": ["1", "tsp"],
       "Baking powder": ["2", "tsp"], "Salt": ["1/2", "tsp"],
-      "Bananas": ["3", "whole"]
-    },
+      "Bananas": ["3", "whole"]},
     "image": "image/banana muffins.png",
     "steps": ["Preheat the oven to 350°F (175°C).", "In a large bowl, mash the bananas.", 
     "Add melted butter, sugar, eggs, and vanilla extract to the mashed bananas and mix well.", 
