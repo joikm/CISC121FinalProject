@@ -2,7 +2,6 @@
   {"name": "Shortbread Cookies",
     "category": "Cookies",
     "ingredients": ["Flour", "Butter", "Granulated sugar", "Salt"],
-    "measurements": {"Flour": "1 cup", "Butter": "1/2 cup", "Granulated sugar": "1/4 cup", "Salt": "1/4 tsp"},
     "base_servings": 12,
     "serving_unit": "cookies",
     "amounts": {
@@ -22,7 +21,6 @@
     "category": "Cookies",
     "ingredients": ["Flour", "Butter", "Granulated sugar", "Brown sugar", "Eggs", 
     "Vanilla extract", "Baking soda", "Salt", "Chocolate chips"],
-    "measurements": {"Flour": "2 1/4 cups", "Butter": "1 cup", "Granulated sugar": "3/4 cup", "Brown sugar": "3/4 cup", "Eggs": "2", "Vanilla extract": "2 tsp", "Baking soda": "1 tsp", "Salt": "1 tsp", "Chocolate chips": "2 cups"},
     "base_servings": 12,
     "serving_unit": "cookies",
     "amounts": {
@@ -46,7 +44,6 @@
     "category": "Cookies",
     "ingredients": ["Flour", "Butter", "Granulated sugar", "Brown sugar", "Eggs", 
     "Vanilla extract", "Baking soda", "Salt", "Cinnamon", "Oats"],
-    "measurements": {"Flour": "1 1/2 cups", "Butter": "1 cup", "Granulated sugar": "3/4 cup", "Brown sugar": "3/4 cup", "Eggs": "2", "Vanilla extract": "2 tsp", "Baking soda": "1 tsp", "Salt": "1/2 tsp", "Cinnamon": "1 tsp", "Oats": "3 cups"},
     "base_servings": 12,
     "serving_unit": "cookies",
     "amounts": {
@@ -68,7 +65,6 @@
     "category": "Cookies",
     "ingredients": ["Flour", "Butter", "Granulated sugar", "Eggs", 
     "Vanilla extract", "Baking powder", "Salt"],
-    "measurements": {"Flour": "2 3/4 cups", "Butter": "1 cup", "Granulated sugar": "1 1/2 cups", "Eggs": "2", "Vanilla extract": "2 tsp", "Baking powder": "1 tsp", "Salt": "1/2 tsp"},
     "base_servings": 12,
     "serving_unit": "cookies",
     "amounts": {
@@ -89,7 +85,6 @@
     "category": "Brownies",
     "ingredients": ["Flour", "Butter", "Granulated sugar", "Brown sugar", "Eggs", 
     "Vanilla extract", "Baking powder", "Salt", "Cocoa powder"],
-    "measurements": {"Flour": "1 cup", "Butter": "3/4 cup", "Granulated sugar": "1 1/2 cups", "Brown sugar": "1/2 cup", "Eggs": "3", "Vanilla extract": "2 tsp", "Baking powder": "1 tsp", "Salt": "1/2 tsp", "Cocoa powder": "3/4 cup"},
     "base_servings": 9,
     "serving_unit": "pieces",
     "amounts": {
@@ -110,7 +105,6 @@
     "category": "Brownies",
     "ingredients": ["Flour", "Butter", "Granulated sugar", "Brown sugar", "Eggs", 
     "Vanilla extract", "Baking powder", "Salt"],
-    "measurements": {"Flour": "2 cups", "Butter": "1 cup", "Granulated sugar": "1 cup", "Brown sugar": "1 cup", "Eggs": "2", "Vanilla extract": "2 tsp", "Baking powder": "1 tsp", "Salt": "1/2 tsp"},
     "base_servings": 9,
     "serving_unit": "pieces",
     "amounts": {
@@ -130,7 +124,6 @@
     "category": "Cheesecakes",
     "ingredients": ["Cream cheese", "Granulated sugar", "Eggs", 
     "Vanilla extract", "Graham cracker crumbs", "Butter"],
-    "measurements": {"Cream cheese": "32 oz (4 cups)", "Granulated sugar": "1 cup", "Eggs": "4", "Vanilla extract": "2 tsp", "Graham cracker crumbs": "2 cups", "Butter": "1/2 cup"},
     "base_servings": 12,
     "serving_unit": "slices",
     "amounts": {
@@ -150,7 +143,6 @@
     "category": "Cheesecakes",
     "ingredients": ["Cream cheese", "Granulated sugar", "Eggs", 
     "Vanilla extract", "Graham cracker crumbs", "Butter", "Cocoa powder"],
-    "measurements": {"Cream cheese": "32 oz (4 cups)", "Granulated sugar": "1 cup", "Eggs": "4", "Vanilla extract": "2 tsp", "Graham cracker crumbs": "2 cups", "Butter": "1/2 cup", "Cocoa powder": "1/2 cup"},
     "base_servings": 12,
     "serving_unit": "slices",
     "amounts": {
@@ -171,7 +163,6 @@
     "category": "Muffins",
     "ingredients": ["Flour", "Butter", "Granulated sugar", "Eggs", "Milk", 
     "Vanilla extract", "Baking powder", "Salt"],
-    "measurements": {"Flour": "2 cups", "Butter": "1/2 cup", "Granulated sugar": "3/4 cup", "Eggs": "2", "Milk": "3/4 cup", "Vanilla extract": "2 tsp", "Baking powder": "2 1/2 tsp", "Salt": "1/2 tsp"},
     "base_servings": 12,
     "serving_unit": "muffins",
     "amounts": {
@@ -191,7 +182,6 @@
     "category": "Muffins",
     "ingredients": ["Flour", "Butter", "Granulated sugar", "Eggs", "Milk", 
     "Vanilla extract", "Baking powder", "Salt", "Bananas"],
-    "measurements": {"Flour": "2 cups", "Butter": "1/2 cup", "Granulated sugar": "3/4 cup", "Eggs": "2", "Milk": "1/2 cup", "Vanilla extract": "1 tsp", "Baking powder": "2 tsp", "Salt": "1/2 tsp", "Bananas": "3"},
     "base_servings": 12,
     "serving_unit": "muffins",
     "amounts": {
@@ -207,5 +197,4 @@
     "Gradually add the dry ingredients to the wet ingredients and mix until just combined.", 
     "Pour the batter into a greased muffin tin.", "Bake for 20-25 minutes or until a toothpick inserted into the center comes out clean.", 
     "Allow muffins to cool before serving."]}
-
 ]
